@@ -1,0 +1,11 @@
+{
+  "appId": "com.valdoria.cronicas",
+  "appName": "Crônicas de Valdoria",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
